@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Janmejai Singh Minhas — I take AI apart to see what it costs</title>
+  <meta name="description" content="Janmejai Singh Minhas writes teardowns of how real companies build and pay for AI, with the numbers. Credit risk modelling at American Express, peer-reviewed medical imaging research, red-teaming frontier models, MBA at XLRI." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Janmejai Singh Minhas — an exploded view" />
+  <meta property="og:description" content="Teardowns of how real companies build and pay for AI, with the numbers." />
+  <meta property="og:image" content="/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Janmejai Singh Minhas",
+      "url": "https://janmejai.in/about/",
+      "description": "Writes teardowns of how real companies build and pay for AI, with the numbers.",
+      "jobTitle": "Applied AI writer and builder",
+      "affiliation": { "@type": "EducationalOrganization", "name": "XLRI" },
+      "alumniOf": { "@type": "EducationalOrganization", "name": "UIET, Panjab University, Chandigarh" },
+      "knowsAbout": ["LLM inference economics", "AI agents", "Model Context Protocol", "Credit risk modelling", "Medical imaging", "AI red-teaming"],
+      "sameAs": [
+        "https://janmejai.in",
+        "https://github.com/janmejai2002",
+        "https://linkedin.com/in/janmejai",
+        "https://doi.org/10.1016/j.eswa.2022.117202",
+        "https://doi.org/10.1007/s11042-023-17495-z"
+      ]
+    }
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#thesis">Skip to content</a>
+
+  <!-- Loader: the screen itself is the plate that breaks open -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__half loader__half--a"></div>
+    <div class="loader__half loader__half--b"></div>
+    <svg class="loader__crack" viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="" /></svg>
+    <div class="loader__meta">
+      <span class="loader__k">Fig. 0</span>
+      <span class="loader__n">00</span>
+      <span class="loader__k">assembling</span>
+    </div>
+  </div>
+
+  <canvas class="gl" aria-hidden="true"></canvas>
+  <div class="poster" aria-hidden="true"></div>
+  <svg class="callouts" aria-hidden="true"></svg>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span></span></div>
+
+  <div class="topfade" aria-hidden="true"></div>
+  <header class="top">
+    <a class="mark" href="#top" aria-label="Back to top"><span>J</span><span>S</span><span>M</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#teardown">Fig. 1</a>
+      <a href="#breaks">Breaks</a>
+      <a href="#builds">Builds</a>
+      <a href="#writes">Writes</a>
+      <a href="#path">Path</a>
+      <a href="#contact" class="nav__cta">Work with me</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" data-scene="hero">
+      <p class="hero__fig mono"><span>Fig. 0</span><span class="hero__coord" data-coord>lat 00.000 · lon 00.000</span></p>
+      <h1 class="hero__name">
+        <span class="line"><span class="w">Janmejai</span></span>
+        <span class="line"><span class="w">Singh</span> <span class="w it">Minhas</span></span>
+      </h1>
+      <div class="hero__foot">
+      <p class="hero__lede">I take AI systems apart to see how they work, where they break, and what they really cost.</p>
+      <p class="hero__hint mono"><span class="dot"></span><span class="hint-fine">Move across it to find the seams.</span><span class="hint-touch">Touch it to find the seams.</span> Scroll to open it up.</p>
+      </div>
+    </section>
+
+    <!-- FIG 1: the exploded view -->
+    <section id="teardown" class="teardown" data-scene="teardown">
+      <div class="teardown__sticky">
+        <p class="teardown__cap mono"><span>Fig. 1</span> Exploded view of one person. Nine parts, each with a receipt.</p>
+        <ol class="parts" data-parts>
+          <li data-part="0"><b>Credit risk models</b><span>American Express · risk modelling, 2026</span></li>
+          <li data-part="1"><b>Glaucoma from 3D retinal scans</b><span>96% accuracy · Elsevier, ESWA</span></li>
+          <li data-part="2"><b>Red-teaming frontier models</b><span>36 unique breaks · Gray Swan #352</span></li>
+          <li data-part="3"><b>3harness</b><span>Claude, Codex and Gemini as one team · 87 jobs</span></li>
+          <li data-part="4"><b>Cordis</b><span>Catches AI agents faking a passing test</span></li>
+          <li data-part="5"><b>A blog that runs itself</b><span>Writes, checks, repairs, publishes · $0 servers</span></li>
+          <li data-part="6"><b>Teardowns</b><span>Uber · Pinterest · Salesforce · Anthropic</span></li>
+          <li data-part="7"><b>X-ray denoising review</b><span>Springer, MTAP · 750+ accesses</span></li>
+          <li data-part="8"><b>INFERENCE</b><span>150,033-word book on AI cost, co-written</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- THESIS -->
+    <section id="thesis" class="thesis" data-scene="thesis">
+      <p class="eyebrow mono">The one sentence</p>
+      <h2 class="big" data-split>Every AI system has a <em>seam:</em> where the money leaks, the model breaks, or the claim stops holding. I find it, put a number on it, and <em>show the working.</em></h2>
+      <p class="thesis__note">The Japanese art of <em>kintsugi</em> mends broken pottery with gold, so the repair becomes the most beautiful part. My blog is named after its sister idea, <em>wabi-sabi</em>. This page is built the same way: one object, opened along its seams.</p>
+    </section>
+
+    <!-- BREAKS -->
+    <section id="breaks" class="breaks" data-scene="breaks">
+      <p class="eyebrow mono"><span class="num">01</span> I break things</p>
+      <h2 class="h2" data-split>Before I trust a model, I try to make it <em>misbehave.</em></h2>
+      <p class="body">On Gray Swan's arena I attack frontier models: jailbreaks, prompt injection, agents talked into doing what they were told never to do. The same instinct runs through every teardown I write.</p>
+      <dl class="stats">
+        <div><dt>Global rank, Gray Swan</dt><dd><span class="hash">#</span><span data-count="352">352</span></dd></div>
+        <div><dt>Unique model breaks</dt><dd><span data-count="36">36</span></dd></div>
+        <div><dt>Attack submissions</dt><dd><span data-count="414">414</span></dd></div>
+      </dl>
+    </section>
+
+    <!-- BUILDS -->
+    <section id="builds" class="builds" data-scene="builds">
+      <p class="eyebrow mono"><span class="num">02</span> I build things</p>
+      <h2 class="h2" data-split>Systems that have to work <em>outside a notebook.</em></h2>
+      <ul class="rows">
+        <li class="row">
+          <a href="https://3harness.janmejai.in" target="_blank" rel="noopener">
+            <span class="row__n mono">A</span>
+            <span class="row__name">3harness</span>
+            <span class="row__what">Claude, Codex and Gemini as a coding team on one laptop. Each worker gets its own workspace, tests must pass, and a second agent reviews before merge.</span>
+            <span class="row__fig mono">87 jobs · 94.4% verified</span>
+          </a>
+        </li>
+        <li class="row">
+          <a href="https://github.com/janmejai2002/cordis" target="_blank" rel="noopener">
+            <span class="row__n mono">B</span>
+            <span class="row__name">Cordis</span>
+            <span class="row__what">Stops AI coding agents from quietly weakening tests: deleted, skipped or faked-pass tests get caught. Runs locally. On PyPI as cordis-verify.</span>
+            <span class="row__fig mono">440 tests · stdlib only</span>
+          </a>
+        </li>
+        <li class="row">
+          <a href="https://janmejai.in/blog/how-this-blog-builds-itself/" target="_blank" rel="noopener">
+            <span class="row__n mono">C</span>
+            <span class="row__name">janmejai.in</span>
+            <span class="row__what">A publication that runs itself: it finds topics, drafts, draws its own artwork, checks facts, repairs what failed overnight and publishes, at zero server cost.</span>
+            <span class="row__fig mono">200+ articles · $0 servers</span>
+          </a>
+        </li>
+        <li class="row">
+          <a href="https://janmejai.in/inference/" target="_blank" rel="noopener">
+            <span class="row__n mono">D</span>
+            <span class="row__name">INFERENCE</span>
+            <span class="row__what">A book on what AI choices cost in time and money, co-written with Chaitanya Sharma. 36 units, 178 primary sources, its own print pipeline.</span>
+            <span class="row__fig mono">150,033 words</span>
+          </a>
+        </li>
+        <li class="row">
+          <a href="https://janmejai.in/tools/prompt-caching-calculator/" target="_blank" rel="noopener">
+            <span class="row__n mono">E</span>
+            <span class="row__name">Prompt caching calculator</span>
+            <span class="row__what">Works out whether prompt caching saves money on your workload, and the break-even call count.</span>
+            <span class="row__fig mono">free tool</span>
+          </a>
+        </li>
+        <li class="row">
+          <a href="https://janmejai.in/tracker/" target="_blank" rel="noopener">
+            <span class="row__n mono">F</span>
+            <span class="row__name">AI claims tracker</span>
+            <span class="row__what">Public claims about AI deployments, checked against the evidence, each with a verdict and a primary source.</span>
+            <span class="row__fig mono">verdict + source</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- WRITES -->
+    <section id="writes" class="writes" data-scene="writes">
+      <p class="eyebrow mono"><span class="num">03</span> I take companies apart</p>
+      <h2 class="h2" data-split>Teardowns of how real companies build and pay for AI, <em>with the numbers.</em></h2>
+      <div class="cards">
+        <a class="card" href="https://janmejai.in/blog/uber-querygpt-text-to-sql-case-study/" target="_blank" rel="noopener">
+          <span class="card__co mono">Uber</span>
+          <span class="card__num"><span data-count="10">10</span><i>→</i><span data-count="3">3</span><small>min</small></span>
+          <span class="card__t">How QueryGPT picks 7 vetted tables and 20 sample queries before it writes a line of SQL.</span>
+        </a>
+        <a class="card" href="https://janmejai.in/blog/pinterest-4b-journey-llm-gpu-cost-autopsy/" target="_blank" rel="noopener">
+          <span class="card__co mono">Pinterest</span>
+          <span class="card__num"><span data-count="775">775</span><small>req/s</small></span>
+          <span class="card__t">A distilled 4B model on 100 L40S GPUs, and what it did to cost of revenue.</span>
+        </a>
+        <a class="card" href="https://janmejai.in/blog/salesforce-agentforce-autopsy/" target="_blank" rel="noopener">
+          <span class="card__co mono">Salesforce</span>
+          <span class="card__num"><small>$</small><span data-count="2">2</span><small>trap</small></span>
+          <span class="card__t">Why an AI support agent can raise costs when deflection fails, worked through the unit economics.</span>
+        </a>
+        <a class="card" href="https://janmejai.in/blog/dont-build-agents-build-skills/" target="_blank" rel="noopener">
+          <span class="card__co mono">Anthropic</span>
+          <span class="card__num card__num--word">skills &gt; agents</span>
+          <span class="card__t">Why progressive skill folders replace bloated tool schemas.</span>
+        </a>
+      </div>
+      <p class="writes__more"><a href="https://janmejai.in" class="link">Read the teardowns on janmejai.in <span aria-hidden="true">↗</span></a></p>
+    </section>
+
+    <!-- RESEARCH -->
+    <section id="research" class="research" data-scene="research">
+      <p class="eyebrow mono"><span class="num">04</span> I publish</p>
+      <h2 class="h2" data-split>Medical imaging research, <em>peer-reviewed.</em></h2>
+      <ol class="papers">
+        <li>
+          <a href="https://doi.org/10.1016/j.eswa.2022.117202" target="_blank" rel="noopener">
+            <span class="paper__venue mono">Expert Systems with Applications · Elsevier</span>
+            <span class="paper__t">Fused framework for glaucoma diagnosis using optical coherence tomography images</span>
+            <span class="paper__k mono">4 fused deep models · 1.1k 3D retinal scans · 96% accuracy</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://doi.org/10.1007/s11042-023-17495-z" target="_blank" rel="noopener">
+            <span class="paper__venue mono">Multimedia Tools and Applications · Springer</span>
+            <span class="paper__t">Denoising techniques for cephalometric X-ray images: a comprehensive review</span>
+            <span class="paper__k mono">10+ architectures surveyed · 750+ accesses</span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PATH -->
+    <section id="path" class="path" data-scene="path">
+      <p class="eyebrow mono"><span class="num">05</span> The path</p>
+      <h2 class="h2" data-split>Engineer, researcher, risk modeller, <em>MBA.</em></h2>
+      <ol class="tl">
+        <li><span class="tl__y mono">2025–27</span><span class="tl__r">MBA (Business Management)</span><span class="tl__o">XLRI</span></li>
+        <li><span class="tl__y mono">2026</span><span class="tl__r">Summer intern, risk modelling</span><span class="tl__o">American Express · credit risk rating models for the business card portfolio</span></li>
+        <li><span class="tl__y mono">2024</span><span class="tl__r">Live project, enterprise LLM</span><span class="tl__o">Alps Technosystems · a RAG assistant over 50k+ internal documents</span></li>
+        <li><span class="tl__y mono">2023</span><span class="tl__r">Software developer, Python</span><span class="tl__o">Marg ERP · a receipt-parsing engine for SME accounting, 98% accurate</span></li>
+        <li><span class="tl__y mono">2021–22</span><span class="tl__r">Visiting research fellow</span><span class="tl__o">Nottingham Trent University · 1 of 2 picked from 1,800+ · EV battery temperature forecasting</span></li>
+        <li><span class="tl__y mono">2021–22</span><span class="tl__r">AI project lead</span><span class="tl__o">Design Innovation Centre, Chandigarh · a team of 25+ across AI and IoT</span></li>
+        <li><span class="tl__y mono">B.E.</span><span class="tl__r">Information Technology (Hons)</span><span class="tl__o">UIET, Panjab University, Chandigarh</span></li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact" data-scene="mend">
+      <p class="eyebrow mono">Fig. 2 · Reassembled, with the seams showing</p>
+      <h2 class="huge" data-split>Have a system you want <em>taken apart?</em></h2>
+      <p class="body">Teardowns, AI cost reviews, red-team passes, or building the thing properly the first time. Messages come straight to me.</p>
+      <div class="ctas">
+        <a class="btn btn--gold" href="mailto:janmejai2002@gmail.com">Email me</a>
+        <a class="btn" href="https://linkedin.com/in/janmejai" target="_blank" rel="noopener me">LinkedIn</a>
+        <a class="btn" href="https://github.com/janmejai2002" target="_blank" rel="noopener me">GitHub</a>
+        <a class="btn" href="https://janmejai.in" rel="noopener">janmejai.in</a>
+      </div>
+      <footer class="foot mono">
+        <span>© 2026 Janmejai Singh Minhas</span>
+        <span>Built by hand and by agents · three.js · no trackers</span>
+      </footer>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
