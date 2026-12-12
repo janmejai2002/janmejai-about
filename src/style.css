@@ -187,3 +187,16 @@ button { font: inherit; color: inherit; }
 .own { color: var(--ink-2); font-family: var(--sans); font-size: 0.85rem; margin-top: 0.6rem; letter-spacing: 0; }
 .fam { font-family: var(--mach); font-size: 1rem; letter-spacing: 0.08em; color: var(--mute); margin-top: 0.35rem; text-transform: lowercase; }
 .fam:first-child { margin-top: 0; }
+
+.cred { display: flex; flex-wrap: wrap; margin: 0; background: var(--ink); color: var(--acid); font-family: var(--mach); font-size: 1.15rem; letter-spacing: 0.04em; border: 2px solid var(--ink); border-top: 0; }
+.cred span { padding: 0.45rem 1.1rem; border-right: 1px solid rgba(228, 255, 61, 0.35); }
+.cred span:first-child { font-weight: 700; }
+.cred span:last-child { border-right: 0; }
+.kit { margin-top: 1.8rem; border-top: 2px solid var(--ink); padding-top: 1rem; }
+.kit h3 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.5rem; margin: 0 0 0.8rem; }
+.kit dl { margin: 0; display: grid; gap: 0.55rem; }
+.kit dl div { display: grid; grid-template-columns: 12rem 1fr; gap: 0.8rem; align-items: baseline; }
+.kit dt { font-family: var(--mach); font-size: 1.05rem; color: var(--ultra); letter-spacing: 0.04em; }
+.kit dd { margin: 0; display: flex; flex-wrap: wrap; gap: 0.35rem 0.4rem; }
+.kit dd span { font-size: 0.95rem; padding: 0.1rem 0.5rem; line-height: 1.55; box-shadow: inset 0 0 0 1.5px var(--ink); }
+@media (max-width: 700px) { .kit dl div { grid-template-columns: 1fr; gap: 0.25rem; } .cred { font-size: 1rem; } .cred span { border-right: 0; } }
