@@ -16,3 +16,9 @@ as in badly redacted PDFs.
 ```
 npm install && npm run dev
 ```
+
+## Publishing to janmejai.in/about/
+
+`npm run build:blog` builds for the `/about/` path (indexable, canonical on janmejai.in, Umami on) into `dist-blog/`.
+Copy that folder to `site/public/about/` in janmejai2002/janmejai2002.github.io and open a PR there.
+`npm run build` is the Vercel preview (noindex).

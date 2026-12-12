@@ -36,7 +36,10 @@ button { font: inherit; color: inherit; }
 
 /* ---------- the document ---------- */
 .doc { padding: var(--pad); padding-bottom: 6rem; max-width: 62rem; }
-.sys { font-family: var(--mach); font-size: 1.05rem; letter-spacing: 0.04em; color: var(--ultra); margin: 0 0 2.2rem; }
+.topbar { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin: 0 0 2.2rem; }
+.home { font-family: var(--mach); font-size: 1.05rem; letter-spacing: 0.04em; color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--acid); }
+.home:hover { background: var(--acid); }
+.sys { font-family: var(--mach); font-size: 1.05rem; letter-spacing: 0.04em; color: var(--ultra); margin: 0; }
 .sys b { font-weight: 700; padding: 0 0.3em; background: var(--ultra); color: var(--paper); }
 .sys.leaking b { background: var(--verm); }
 .sys.broken b { background: var(--acid); color: var(--ink); }

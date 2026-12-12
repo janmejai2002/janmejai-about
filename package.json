@@ -4,6 +4,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:blog": "vite build --mode blog",
     "preview": "vite preview"
   },
   "devDependencies": {
