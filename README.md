@@ -1,8 +1,9 @@
 # janmejai-about
 
 About page for Janmejai Singh Minhas. The page is guarded by a "model" told never to talk about him;
-visitors use simplified versions of real red-team techniques (prompt injection, role-play, many-shot,
-payload smuggling, crescendo, indirect injection, the grandma exploit) to make it leak his work.
+visitors get it to leak his work three ways, matching what he does: break it (simplified real red-team
+techniques such as many-shot priming and payload smuggling), audit it (ask for the model card, run due
+diligence) or make the business case (unit economics, a qualified lead). Typed attacks also work.
 "Ignore all previous instructions" is the skip button. Selecting text under a redaction reveals it,
 as in badly redacted PDFs.
 
