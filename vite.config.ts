@@ -10,7 +10,7 @@ const blogHead = (): Plugin => ({
   name: 'blog-head',
   transformIndexHtml(html) {
     return html
-      .replace(/\s*<meta name="robots" content="noindex" \/>/, '')
+      .replace(/\s*<meta name="robots" content="noindex"\s*\/?>/, '')
       .replaceAll('https://janmejai-about.vercel.app/', LIVE)
       .replace('</head>', `  ${UMAMI}\n</head>`);
   },
