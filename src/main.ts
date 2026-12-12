@@ -152,6 +152,7 @@ function sceneFor(name: string, t: number): Params {
       return narrow ? P({ y: 0.36, scale: Math.min(0.46, 0.62 * (innerWidth / innerHeight)), seam: 0.08, spin: 0.12 })
                     : P({ x: 0.36, y: 0.2, scale: 0.62, seam: 0.08, spin: 0.12 });
     case 'teardown': {
+      if (reduced) return P({ x: side || 0.6, scale: 0.4, explode: 0.2, seam: 0.4, core: 0.3 });
       const e = sm(0.0, 0.32, t);
       const sc = narrow ? Math.min(0.22, 0.34 * (innerWidth / innerHeight)) : 0.34;
       return P({ x: 0, y: narrow ? 0.02 + 0.42 * e : -0.04, scale: 0.42 + (sc - 0.42) * e, explode: e, seam: 0.15 + 0.35 * e, spin: 0.05 - 0.03 * e, core: e });
