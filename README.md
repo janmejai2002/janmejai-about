@@ -1,17 +1,17 @@
 # janmejai-about
 
-The About / portfolio page for Janmejai Singh Minhas: "an exploded view of one person".
-A glazed black sphere, fractured into Voronoi shards with gold (kintsugi) break faces,
-opens up as you scroll; each part of the teardown is labelled with a receipt.
+About page for Janmejai Singh Minhas. The page is guarded by a "model" told never to talk about him;
+visitors use simplified versions of real red-team techniques (prompt injection, role-play, many-shot,
+payload smuggling, crescendo, indirect injection, the grandma exploit) to make it leak his work.
+"Ignore all previous instructions" is the skip button. Selecting text under a redaction reveals it,
+as in badly redacted PDFs.
 
-- Vite + TypeScript + three.js (no framework), Lenis smooth scroll
-- All content is plain semantic HTML in `index.html`; the WebGL layer is decoration
-- Fallbacks: `prefers-reduced-motion` (static object, plain list), no WebGL (poster image), no JS (readable page)
-- `meta robots noindex` is on while this lives on a preview URL. Remove it, and point the
-  canonical to https://janmejai.in/about/, when the domain moves.
+- Vite + TypeScript, no framework, ~9 KB of JS. Fonts: Bodoni Moda, Anybody, Handjet (self-hosted via Fontsource).
+- All content is real HTML in `index.html`; redactions are CSS applied only when JS runs, so crawlers,
+  screen readers and no-JS visitors get everything.
+- `meta robots noindex` and the canonical point at the Vercel URL while this is a preview. Change both when it
+  moves to https://janmejai.in/about/.
 
 ```
-npm install
-npm run dev
-npm run build
+npm install && npm run dev
 ```
