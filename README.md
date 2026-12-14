@@ -3,7 +3,7 @@
 About page for Janmejai Singh Minhas. The page is guarded by a "model" told never to talk about him;
 visitors get it to leak his work three ways, matching what he does: break it (simplified real red-team
 techniques such as many-shot priming and payload smuggling), audit it (ask for the model card, run due
-diligence) or make the business case (unit economics, a qualified lead). Typed attacks also work.
+diligence) or make the business case (unit economics, a real conversation). Typed attacks also work.
 "Ignore all previous instructions" is the skip button. Selecting text under a redaction reveals it,
 as in badly redacted PDFs.
 

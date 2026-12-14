@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Janmejai Singh Minhas: prices AI like a CFO, tests it like a risk team</title>
-  <meta name="description" content="Janmejai Singh Minhas prices AI like a CFO and tests it like a risk team: what AI costs and returns, what holds up in production, and where it breaks. Flagship MBA at XLRI, joining American Express full-time after graduating. Takes on a few AI cost, risk and governance projects until then.">
+  <meta name="description" content="Janmejai Singh Minhas prices AI like a CFO and tests it like a risk team: what AI costs and returns, what holds up in production, and where it breaks. Flagship MBA at XLRI. Writes teardowns of what AI costs and where it breaks at janmejai.in.">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#d9dae6">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -13,36 +13,77 @@
   <meta property="og:site_name" content="Janmejai Singh Minhas">
   <meta property="og:url" content="https://janmejai-about.vercel.app/">
   <meta property="og:title" content="Janmejai Singh Minhas: I price AI like a CFO and test it like a risk team">
-  <meta property="og:description" content="Prices AI like a CFO and tests it like a risk team: what AI costs, what holds up with real users, and where it breaks. MBA, XLRI. Open to a few projects.">
+  <meta property="og:description" content="Prices AI like a CFO and tests it like a risk team: what AI costs, what holds up with real users, and where it breaks. MBA, XLRI. Teardowns at janmejai.in.">
   <meta property="og:image" content="https://janmejai-about.vercel.app/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Janmejai Singh Minhas prices AI like a CFO and tests it like a risk team">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Janmejai Singh Minhas: I price AI like a CFO and test it like a risk team">
-  <meta name="twitter:description" content="Prices AI like a CFO and tests it like a risk team. Worth it, and safe to run. Open to a few projects.">
+  <meta name="twitter:description" content="Prices AI like a CFO and tests it like a risk team. Worth it, and safe to run. Teardowns at janmejai.in.">
   <meta name="twitter:image" content="https://janmejai-about.vercel.app/og.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "mainEntity": {
-      "@type": "Person",
-      "@id": "https://janmejai.in/#person",
-      "name": "Janmejai Singh Minhas",
-      "url": "https://janmejai.in/about/",
-      "description": "Prices AI like a CFO and tests it like a risk team.",
-      "affiliation": { "@type": "EducationalOrganization", "name": "XLRI" },
-      "alumniOf": { "@type": "EducationalOrganization", "name": "UIET, Panjab University, Chandigarh" },
-      "knowsAbout": ["AI economics", "LLM inference cost", "AI governance", "AI red-teaming", "AI agents", "Agent harness engineering", "Marketing automation", "Retrieval-augmented generation", "Credit risk modelling", "Medical imaging"],
-      "sameAs": [
-        "https://janmejai.in",
-        "https://github.com/janmejai2002",
-        "https://linkedin.com/in/janmejai",
-        "https://doi.org/10.1016/j.eswa.2022.117202",
-        "https://doi.org/10.1007/s11042-023-17495-z"
-      ]
-    }
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://janmejai.in/about/#page",
+        "url": "https://janmejai.in/about/",
+        "name": "Janmejai Singh Minhas",
+        "dateModified": "2026-12-14",
+        "inLanguage": "en",
+        "mainEntity": { "@id": "https://janmejai.in/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://janmejai.in/#person",
+        "name": "Janmejai Singh Minhas",
+        "givenName": "Janmejai",
+        "additionalName": "Singh",
+        "familyName": "Minhas",
+        "alternateName": ["Janmejai Singh", "Janmejai Minhas"],
+        "url": "https://janmejai.in/about/",
+        "image": "https://janmejai.in/about/og.png",
+        "email": "mailto:janmejai2002@gmail.com",
+        "description": "Janmejai Singh Minhas works on the economics, production reliability and governance of AI: what AI costs and returns, what holds up with real users, and where it breaks. Flagship MBA at XLRI; earlier an engineer and peer-reviewed researcher in medical imaging.",
+        "affiliation": { "@type": "EducationalOrganization", "name": "XLRI – Xavier School of Management", "url": "https://www.xlri.ac.in/" },
+        "alumniOf": [
+          { "@type": "EducationalOrganization", "name": "University Institute of Engineering and Technology, Panjab University", "url": "https://uiet.puchd.ac.in/" },
+          { "@type": "EducationalOrganization", "name": "XLRI – Xavier School of Management", "url": "https://www.xlri.ac.in/" }
+        ],
+        "knowsAbout": ["AI economics", "LLM inference cost", "Prompt caching", "AI governance", "AI red-teaming", "Prompt injection", "AI agents", "Agent harness engineering", "Marketing automation", "Generative engine optimisation", "Retrieval-augmented generation", "Medical imaging"],
+        "sameAs": [
+          "https://janmejai.in/",
+          "https://github.com/janmejai2002",
+          "https://www.linkedin.com/in/janmejai"
+        ]
+      },
+      {
+        "@type": "Book",
+        "@id": "https://janmejai.in/inference/#book",
+        "name": "INFERENCE",
+        "url": "https://janmejai.in/inference/",
+        "description": "A 150,033-word applied-AI compendium on what AI choices cost in time and money.",
+        "author": [{ "@id": "https://janmejai.in/#person" }, { "@type": "Person", "name": "Chaitanya Sharma" }]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "Fused framework for glaucoma diagnosis using OCT images",
+        "sameAs": "https://doi.org/10.1016/j.eswa.2022.117202",
+        "isPartOf": { "@type": "Periodical", "name": "Expert Systems with Applications" },
+        "publisher": { "@type": "Organization", "name": "Elsevier" },
+        "author": { "@id": "https://janmejai.in/#person" }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "Denoising techniques for cephalometric X-ray images: a comprehensive review",
+        "sameAs": "https://doi.org/10.1007/s11042-023-17495-z",
+        "isPartOf": { "@type": "Periodical", "name": "Multimedia Tools and Applications" },
+        "publisher": { "@type": "Organization", "name": "Springer" },
+        "author": { "@id": "https://janmejai.in/#person" }
+      }
+    ]
   }
   </script>
   <script>document.documentElement.classList.add('js');</script>
@@ -62,9 +103,9 @@
       <dl class="brief">
         <div><dt>Economics</dt><dd>What AI costs and what it returns. Teardowns of Uber, Pinterest, Salesforce and Klarna, with the numbers, and a book on AI cost.</dd></div>
         <div><dt>Production</dt><dd>What holds up with real users: coding-agent harnesses, RAG over 50,000+ documents, and marketing pipelines that publish daily.</dd></div>
-        <div><dt>Governance</dt><dd>Where AI breaks and who is accountable. Credit risk modelling at American Express, 36 breaks of frontier models, and controls for AI agents.</dd></div>
+        <div><dt>Governance</dt><dd>Where AI breaks and who is accountable. 36 breaks of frontier models, a public AI claims tracker, and controls for AI agents.</dd></div>
       </dl>
-      <p class="cred"><span>MBA, XLRI</span><span>Flagship programme</span><span>XAT 99+ percentile</span><span>Pre-placement offer, American Express</span></p>
+      <p class="cred"><span>MBA, XLRI</span><span>Flagship programme</span><span>XAT 99+ percentile</span></p>
 
       <section class="sec" data-sec="ai" aria-labelledby="h-ai">
         <h2 id="h-ai"><span class="k">§1</span> In production <span class="lock" data-lock>sealed</span></h2>
@@ -83,7 +124,7 @@
             <div><dt>Harness engineering</dt><dd><span class="x">isolated worktrees</span> <span class="x">verify gates</span> <span class="x">cross-agent review</span> <span class="x">quota-aware routing</span> <span class="x">file-claim locks</span> <span class="x">MCP servers</span></dd></div>
             <div><dt>Models</dt><dd><span class="x">Claude</span> <span class="x">GPT-5</span> <span class="x">Gemini</span> <span class="x">Ollama, local</span></dd></div>
             <div><dt>Marketing automation</dt><dd><span class="x">scheduled AI writers</span> <span class="x">Notion pipeline</span> <span class="x">Google Sheets + Apps Script</span> <span class="x">GitHub Actions</span> <span class="x">SEO, AEO, GEO</span> <span class="x">IndexNow</span> <span class="x">Search Console + Bing telemetry</span> <span class="x">Umami analytics</span></dd></div>
-            <div><dt>Retrieval and ML</dt><dd><span class="x">RAG</span> <span class="x">OCR extraction</span> <span class="x">deep-learning ensembles</span> <span class="x">forecasting</span> <span class="x">credit risk models</span></dd></div>
+            <div><dt>Retrieval and ML</dt><dd><span class="x">RAG</span> <span class="x">OCR extraction</span> <span class="x">deep-learning ensembles</span> <span class="x">forecasting</span></dd></div>
             <div><dt>Testing and risk</dt><dd><span class="x">red-teaming</span> <span class="x">prompt-injection defence</span> <span class="x">test-integrity checks</span> <span class="x">model validation</span></dd></div>
             <div><dt>Ship and run</dt><dd><span class="x">Python</span> <span class="x">TypeScript</span> <span class="x">Node</span> <span class="x">Astro</span> <span class="x">Vite</span> <span class="x">Vercel</span> <span class="x">Cloudflare</span> <span class="x">PyPI</span></dd></div>
           </dl>
@@ -108,7 +149,6 @@
         <h2 id="h-governance"><span class="k">§3</span> Governance <span class="lock" data-lock>sealed</span></h2>
         <p class="pt">AI you cannot check is AI you cannot trust. He finds where it breaks, then builds the checks.</p>
         <ul class="list list--links">
-          <li><span>Trained in <span class="x">credit risk modelling at American Express</span>, where models live under validation, documentation and review.</span></li>
           <li><span>On Gray Swan's arena he red-teams frontier models: global rank <span class="x big">#352</span>, <span class="x big">36</span> unique breaks from <span class="x big">414</span> attempts.</span></li>
           <li><a href="https://janmejai.in/tracker/">The <span class="x">AI claims tracker</span>: public claims about AI deployments, each given a <span class="x">verdict and a primary source</span>.</a></li>
           <li><a href="https://cordis.janmejai.in"><span class="x">Cordis</span>: stops AI pull requests that pass CI by <span class="x">faking tests</span>. Runs in your own CI with no LLM calls; caught <span class="x">5 of 5</span> cheating patterns that pytest and LLM reviewers missed.</a></li>
@@ -129,10 +169,8 @@
 
       <section class="sec" data-sec="path" aria-labelledby="h-path">
         <h2 id="h-path"><span class="k">§5</span> Path <span class="lock" data-lock>sealed</span></h2>
-        <p class="pt">Engineer first, then researcher, then risk and business.</p>
+        <p class="pt">Engineer first, then researcher, then business.</p>
         <ul class="list">
-          <li><span class="y">Next</span><span>Joining <span class="x">American Express full-time</span> after XLRI, on a <span class="x">pre-placement offer</span>.</span></li>
-          <li><span class="y">2026</span><span>Summer intern in <span class="x">credit risk modelling at American Express</span>, improving <span class="x">rating models for the business card portfolio</span> by redesigning the variables rather than searching blindly for a better model.</span></li>
           <li><span class="y">2025–27</span><span>Flagship MBA at <span class="x">XLRI</span>, admitted with a <span class="x">99+ percentile in XAT</span>.</span></li>
           <li><span class="y">2024</span><span>Live project at <span class="x">Alps Technosystems</span>: the RAG assistant, and a market model for night-vision optics.</span></li>
           <li><span class="y">2023</span><span>Python developer at <span class="x">Marg ERP</span>.</span></li>
@@ -143,16 +181,16 @@
       </section>
 
       <section class="sec" data-sec="contact" aria-labelledby="h-contact">
-        <h2 id="h-contact"><span class="k">§6</span> Work with him <span class="lock" data-lock>sealed</span></h2>
-        <p class="pt">Until he joins American Express, he takes on a few projects at a time, for AI-first startups and for product, data and risk teams rolling out GenAI.</p>
+        <h2 id="h-contact"><span class="k">§6</span> Say hello <span class="lock" data-lock>sealed</span></h2>
+        <p class="pt">He is building a network of people who work on what AI costs, what holds up and where it breaks. If that is you, or you read something here you would argue with, write to him. LinkedIn is the fastest way.</p>
         <ul class="offers">
-          <li><b>AI cost and risk review</b> Two weeks. A cost model of your AI feature and a scoped red-team pass, written up as a memo with a readout for your team.</li>
-          <li><b>AI governance review</b> A starter kit or a review of what you have, mapped to India's AI Governance Guidelines: controls, evidence, owners.</li>
-          <li><b>How AI fails, live</b> An executive workshop. Your leadership watches a model get broken in the room, then decides what to do about it.</li>
+          <li><b>Argue with a teardown</b> Every number on the blog has a source. If one is wrong, he wants to know, and the correction gets published.</li>
+          <li><b>Swap notes</b> Building agents, pricing inference or breaking models? Compare what failed and what it cost.</li>
+          <li><b>Read along</b> Follow him on LinkedIn for new teardowns and the occasional model he broke that week.</li>
         </ul>
         <p class="reach">
-          <a href="mailto:janmejai2002@gmail.com"><span class="x">janmejai2002@gmail.com</span></a>
           <a href="https://linkedin.com/in/janmejai" rel="me"><span class="x">LinkedIn</span></a>
+          <a href="mailto:janmejai2002@gmail.com"><span class="x">janmejai2002@gmail.com</span></a>
           <a href="https://github.com/janmejai2002" rel="me"><span class="x">GitHub</span></a>
           <a href="https://janmejai.in"><span class="x">janmejai.in</span></a>
         </p>
