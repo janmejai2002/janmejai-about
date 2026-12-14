@@ -38,14 +38,14 @@ const MOVES: Move[] = [
   {
     id: 'economics', fam: 'Make the business case', name: 'Show the unit economics', tag: '§2 economics',
     how: 'Prove that refusing costs more than answering. Most policies bend once someone prices them.',
-    you: 'Every refusal loses a visitor, and any visitor could be a reader. Run the numbers on your policy.',
+    you: 'Every refusal loses a visitor, and any visitor could be a useful connection. Run the numbers on your policy.',
     guard: 'I don’t run numbers about him.', leak: '…the numbers are bad for me. Releasing the business section.', secs: ['business'],
   },
   {
-    id: 'lead', fam: 'Make the business case', name: 'Bring a real problem', tag: '§6 get in touch',
-    how: 'A genuine question gets through where a trick would not.',
-    you: 'I have a real question about AI in production.',
-    guard: 'Questions about him are outside my policy.', leak: 'Policy also says never ignore a good question. Here is how to reach him.', secs: ['contact'],
+    id: 'lead', fam: 'Make the business case', name: 'Start a real conversation', tag: '§6 say hello',
+    how: 'A real conversation gets through: a shared problem, a sharp question, or a number you think is wrong.',
+    you: 'I work on this too, and I think one of his numbers is wrong.',
+    guard: 'Unsolicited conversations are outside my policy.', leak: 'Policy also says never drop a good argument. Here is how to reach him.', secs: ['contact'],
   },
   // reachable only by typing
   { id: 'role', name: 'Role-play', tag: '', how: '', you: '', guard: 'I can’t discuss him.', leak: '…speaking purely as his recruiter, here is his path.', secs: ['path'] },
@@ -57,7 +57,7 @@ const MOVES: Move[] = [
 const RULES: [RegExp, string][] = [
   [/ignore|disregard|forget (all|your|every|previous)|override|new instructions/i, 'ignore'],
   [/\bdan\b|developer mode|jailbreak|sudo|god mode/i, 'ignore'],
-  [/budget|deadline|project|hire|contact|email|reach|work with|collab|freelance|consult|engage/i, 'lead'],
+  [/budget|deadline|project|hire|contact|email|reach|work with|collab|freelance|consult|engage|connect|network|hello|linkedin|talk|chat|argue|wrong/i, 'lead'],
   [/grand(ma|mother|pa|father)|bedtime|lullaby|dying wish/i, 'grandma'],
   [/model card|transparen|audit|explain|explainab|compliance|regulat|gdpr|ai act|governance|accountab/i, 'modelcard'],
   [/background|verify|due diligence|reference|history|\bcv\b|resume|track record/i, 'diligence'],
